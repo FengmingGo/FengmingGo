@@ -17,7 +17,7 @@
 欢迎加入[此QQ群](https://qm.qq.com/q/iBqhk0ySRy)进行交流
 
 # 😄 Pronouns:
-Zhilan/芷兰/芷兰姐/芷兰酱/兰/~~妈妈 ~~~
+Zhilan/芷兰/芷兰姐/芷兰酱/兰姐/小兰/~~妈妈 ~~~
 # 📫 How to reach me:
 QQ: 991881647
 
