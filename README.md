@@ -15,7 +15,6 @@
 个人主要在搞后端，对前端GUI以及网站什么的一窍不通
 
 欢迎加入[此QQ群](https://qm.qq.com/q/iBqhk0ySRy)进行交流
-~~也欢迎加入围棋[性压抑群](https://qm.qq.com/q/pjbXFr1I4g)谢谢喵~~
 
 # 😄 Pronouns:
 Zhilan/芷兰/芷兰姐/芷兰酱/兰/~~妈妈 ~~~
